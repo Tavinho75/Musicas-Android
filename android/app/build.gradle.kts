@@ -37,6 +37,7 @@ android {
 
 dependencies {
     implementation("dev.ffmpegkit-maintained:yt-dlp-android:2.0.2")
+    implementation("dev.ffmpegkit-maintained:yt-dlp-android-compat:2.0.2")
     implementation("dev.ffmpegkit-maintained:ffmpeg-kit-audio:8.1.7")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 }
