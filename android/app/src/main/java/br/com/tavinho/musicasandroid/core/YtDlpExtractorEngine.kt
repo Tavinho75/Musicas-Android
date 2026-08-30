@@ -1,20 +1,20 @@
 package br.com.tavinho.musicasandroid.core
 
 import android.content.Context
-import com.ffmpegkit.ytdlp.YtDlp
-import com.ffmpegkit.ytdlp.YtDlpException
+import dev.ffmpegkit_maintained.ytdlp.compat.YoutubeDL
+import dev.ffmpegkit_maintained.ytdlp.compat.YoutubeDLException
 
 class YtDlpExtractorEngine(
     context: Context
 ) : ExtractorEngine {
 
-    private var initialized = false
+    private val initialized: Boolean
 
     init {
         initialized = try {
-            YtDlp.init(context.applicationContext)
+            YoutubeDL.getInstance().init(context.applicationContext)
             true
-        } catch (error: YtDlpException) {
+        } catch (error: YoutubeDLException) {
             false
         }
     }
